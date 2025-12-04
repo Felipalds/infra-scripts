@@ -34,4 +34,4 @@ helm repo add jetstack https://charts.jetstack.io
 
 helm repo update
 
-
+helm install rancher rancher-latest/rancher   --namespace cattle-system   --set hostname=$HOSTNAME  --set bootstrapPassword=admin --set replicas=1
